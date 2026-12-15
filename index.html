@@ -172,6 +172,34 @@ footer{padding-block:26px 40px;font-size:.85rem;color:var(--muted)}
   nav a.hide{display:none}
 }
 
+/* page motion */
+.proof li .ic{margin-bottom:10px}
+.proof b span{font-size:inherit;color:inherit}
+.steps li .ic{margin:6px 0 4px}
+.card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(13,39,45,.12);border-color:var(--accent)}
+.btn{transition:transform .2s ease,filter .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.trio div{transition:transform .25s ease}
+.trio div:hover{transform:translateY(-5px)}
+@keyframes heroUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes heroPhoto{from{clip-path:inset(100% 0 0 0 round 22px);transform:translateY(20px)}to{clip-path:inset(0 0 0 0 round 22px);transform:none}}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes waPulse{0%{box-shadow:0 8px 24px rgba(0,0,0,.22),0 0 0 0 rgba(31,167,101,.55)}100%{box-shadow:0 8px 24px rgba(0,0,0,.22),0 0 0 16px rgba(31,167,101,0)}}
+@media (prefers-reduced-motion:no-preference){
+  .hero>div:first-child>*{animation:heroUp .8s cubic-bezier(.2,.8,.2,1) both}
+  .hero>div:first-child>*:nth-child(2){animation-delay:.1s}
+  .hero>div:first-child>*:nth-child(3){animation-delay:.22s}
+  .hero>div:first-child>*:nth-child(4){animation-delay:.34s}
+  .hero>div:first-child>*:nth-child(5){animation-delay:.46s}
+  .portrait{animation:heroPhoto 1s cubic-bezier(.7,0,.2,1) .15s both}
+  .portrait img{animation:heroZoom 2.4s ease-out .15s both}
+  .portrait em{animation:floaty 3.2s ease-in-out 1.4s infinite}
+  .wa-float{animation:waPulse 2.2s ease-out infinite}
+  html.js .rv{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--rd,0s)}
+  html.js .rv.in{opacity:1;transform:none}
+}
 /* animated icons */
 .ic{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
 .ic.dark{background:rgba(240,176,58,.16);color:#F0B03A;margin-bottom:16px}
@@ -343,9 +371,9 @@ html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
 </div>
 
 <div class="proof"><div class="wrap"><ul>
-  <li><b>ICF ACC</b><span><span class="en">Associate Certified Coach, International Coaching Federation</span><span class="ar">كوتش معتمد من الاتحاد الدولي للكوتشينج</span></span></li>
-  <li><b class="ltr">9,700+</b><span><span class="en">subscribers to my newsletter, From the Hiring Desk</span><span class="ar">مشترك في نشرتي From the Hiring Desk</span></span></li>
-  <li><b>ICF UAE</b><span><span class="en">Chapter Memberships Ambassador</span><span class="ar">سفير العضويات في فرع الإمارات</span></span></li>
+  <li><span class="ic " aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle class="d" pathLength="1" cx="24" cy="19" r="12"/><path d="M17 29l-3 14 10-5 10 5-3-14"/><circle class="pulse" cx="24" cy="19" r="4.5"/></svg></span><b>ICF ACC</b><span><span class="en">Associate Certified Coach, International Coaching Federation</span><span class="ar">كوتش معتمد من الاتحاد الدولي للكوتشينج</span></span></li>
+  <li><span class="ic " aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect class="d" pathLength="1" x="6" y="11" width="36" height="26" rx="4"/><path class="ln" pathLength="1" d="M7 14l17 13 17-13"/></svg></span><b class="ltr"><span id="subs">9,700</span>+</b><span><span class="en">subscribers to my newsletter, From the Hiring Desk</span><span class="ar">مشترك في نشرتي From the Hiring Desk</span></span></li>
+  <li><span class="ic " aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle class="d" pathLength="1" cx="24" cy="24" r="18"/><path d="M6 24h36"/><ellipse class="fade" cx="24" cy="24" rx="8" ry="18"/></svg></span><b>ICF UAE</b><span><span class="en">Chapter Memberships Ambassador</span><span class="ar">سفير العضويات في فرع الإمارات</span></span></li>
 </ul></div></div>
 
 <section id="services"><div class="wrap">
@@ -419,9 +447,9 @@ html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
     <p class="muted"><span class="en">A thoughtful process that starts with you, with no generic checklist.</span><span class="ar">عملية تبدأ منك أنت، وليس بقائمة نصائح عامة لا تناسب الجميع.</span></p>
   </div>
   <ol class="steps">
-    <li><h3><span class="en">Understand</span><span class="ar">نفهم وضعك</span></h3><p><span class="en">Explore your current situation, priorities, strengths, and the challenge you want to work through.</span><span class="ar">نستكشف وضعك الحالي وأولوياتك ونقاط قوتك والتحدي الذي تريد العمل عليه.</span></p></li>
-    <li><h3><span class="en">Get clear</span><span class="ar">نصل إلى الوضوح</span></h3><p><span class="en">Identify meaningful options and define what progress would look like for you.</span><span class="ar">نحدد الخيارات المناسبة ونوضح شكل التقدم الذي تريد الوصول إليه.</span></p></li>
-    <li><h3><span class="en">Take action</span><span class="ar">نبدأ التنفيذ</span></h3><p><span class="en">Turn insight into practical next steps, experiments, and a plan you can own.</span><span class="ar">نحوّل ما توصلنا إليه إلى خطوات عملية وتجارب وخطة تستطيع الالتزام بها.</span></p></li>
+    <li><span class="ic dark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle class="d" pathLength="1" cx="21" cy="21" r="12"/><path d="M30 30l11 11"/><circle class="pulse" cx="21" cy="21" r="4"/></svg></span><h3><span class="en">Understand</span><span class="ar">نفهم وضعك</span></h3><p><span class="en">Explore your current situation, priorities, strengths, and the challenge you want to work through.</span><span class="ar">نستكشف وضعك الحالي وأولوياتك ونقاط قوتك والتحدي الذي تريد العمل عليه.</span></p></li>
+    <li><span class="ic dark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle class="d" pathLength="1" cx="24" cy="22" r="9"/><path d="M20 36h8M21 41h6"/><g class="fade"><path d="M24 5v4M7 22h4M37 22h4M11 9l3 3M37 9l-3 3"/></g></svg></span><h3><span class="en">Get clear</span><span class="ar">نصل إلى الوضوح</span></h3><p><span class="en">Identify meaningful options and define what progress would look like for you.</span><span class="ar">نحدد الخيارات المناسبة ونوضح شكل التقدم الذي تريد الوصول إليه.</span></p></li>
+    <li><span class="ic dark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path class="d" pathLength="1" d="M7 38l11-11 7 7 14-17"/><path class="bobA" d="M30 15h10v10"/></svg></span><h3><span class="en">Take action</span><span class="ar">نبدأ التنفيذ</span></h3><p><span class="en">Turn insight into practical next steps, experiments, and a plan you can own.</span><span class="ar">نحوّل ما توصلنا إليه إلى خطوات عملية وتجارب وخطة تستطيع الالتزام بها.</span></p></li>
   </ol>
 </div></section>
 
@@ -632,6 +660,14 @@ $("discGo").onclick=function(){i=0;ans=[];show("discQuiz");renderQ()};
 $("discBack").onclick=function(){if(i>0){i--;renderQ()}};
 $("discAgain").onclick=function(){i=0;ans=[];show("discQuiz");renderQ()};
 setWa();
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  root.classList.add("js");
+  var rvs=document.querySelectorAll("section .head,.card,.story,.trio>div,.sub,.mission,.steps li,.disc-card,.cvc>*,.about>*,.kayan,.close,.proof li");
+  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var n=e.target;n.classList.add("in");ro.unobserve(n);setTimeout(function(){n.classList.remove("rv","in");n.style.removeProperty("--rd")},1500)}})},{threshold:.12});
+  rvs.forEach(function(n){var k=0,p=n;while((p=p.previousElementSibling)&&k<5)k++;n.style.setProperty("--rd",(k*0.09)+"s");n.classList.add("rv");ro.observe(n)});
+  var sub=$("subs");
+  if(sub){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){co.disconnect();var t0=null;(function tick(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1600),v=Math.round(9700*(1-Math.pow(1-k,3)));sub.textContent=v.toLocaleString("en-US");if(k<1)requestAnimationFrame(tick)})(performance.now())}})},{threshold:.6});co.observe(sub)}
+}
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.4});document.querySelectorAll(".ic").forEach(function(n){io.observe(n)})}
 })();
 
