@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed Mokhtar Career Coach</title>
-<meta name="description" content="Mohamed Mokhtar, ICF ACC Career Coach in the UAE. Coaching for fresh graduates, early-career professionals and universities.">
+<meta name="description" content="Mohamed Mokhtar, ICF ACC Career Coach helping fresh graduates and professionals worldwide build career clarity and take confident next steps.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230D272D'/%3E%3Cpath d='M9 30V15l11 11 11-11v15' fill='none' stroke='%23EAF2F0' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='11.5' r='3.4' fill='%23F0B03A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,213 +171,436 @@ footer{padding-block:26px 40px;font-size:.85rem;color:var(--muted)}
   section{padding-block:48px}
   nav a.hide{display:none}
 }
+
+.steps{grid-template-columns:repeat(3,1fr)}
+.card .tag{margin-top:auto;background:transparent;color:var(--accent);padding:0;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+html[lang="ar"] .card .tag{letter-spacing:0;font-size:.82rem}
+.quote-xl{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,5.4vw,3.2rem);line-height:1.15;max-width:18ch;text-wrap:balance}
+html[lang="ar"] .quote-xl{line-height:1.45}
+.story{display:grid;grid-template-columns:1fr 1.5fr;gap:32px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px;margin-top:34px}
+.story>*{min-width:0}
+.stats{list-style:none;padding:0;display:flex;flex-direction:column;gap:0}
+.stats li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.stats li:last-child{border-bottom:0}
+.stats b{font-family:var(--display);font-size:1.35rem;font-weight:800}
+.stats span{color:var(--muted);font-size:.92rem}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.trio div{background:var(--deep);color:var(--deep-ink);border-radius:18px;padding:24px;min-width:0}
+.trio h3{color:#F0B03A;margin-bottom:6px;font-size:1.25rem}
+.trio p{color:var(--deep-muted);font-size:.95rem}
+.sub{margin-top:54px;display:flex;flex-direction:column;gap:14px}
+.bridge{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.bridge b{font-family:var(--display);border:1.5px solid var(--ink);border-radius:999px;padding:10px 20px}
+.bridge i{font-style:normal;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border-top:2px dashed var(--accent);padding-top:6px;flex:1;min-width:120px;text-align:center}
+.checks{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.checks li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 42px;font-weight:600;position:relative}
+html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
+.checks li::before{content:"\2713";position:absolute;inset-inline-start:16px;color:var(--accent);font-weight:700}
+.mission{margin-top:54px;background:var(--deep);color:var(--deep-ink);border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:12px}
+.mission p{color:#DCE6E4;font-size:1.05rem;max-width:70ch}
+.mission .sign{font-family:var(--display);color:#F0B03A;font-weight:600}
+.mission .eyebrow{color:#F0B03A}
+/* DISC */
+.disc-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px;max-width:900px}
+.disc-card [hidden]{display:none!important}
+.quads{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+.quads div{border-radius:14px;padding:16px;color:#fff;min-width:0}
+.quads b{display:block;font-family:var(--display);font-size:2.2rem;line-height:1}
+.quads span{font-size:.82rem;font-weight:600}
+.qd{background:#B4483A}.qi{background:#C4820A}.qs{background:#3F7D64}.qc{background:#2F5597}
+.disc-top{display:flex;align-items:center;gap:14px;font-size:.85rem;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.disc-prog{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.disc-prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+#discQ{margin:20px 0 16px;font-size:1.3rem}
+.disc-opts{display:grid;gap:10px}
+.disc-opt{font:inherit;text-align:start;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:14px 18px;cursor:pointer}
+.disc-opt:hover{border-color:var(--accent)}
+.disc-opt.sel{background:var(--deep);color:var(--deep-ink);border-color:var(--deep)}
+.disc-back{font:inherit;margin-top:16px;background:none;border:0;color:var(--muted);font-weight:600;font-size:.88rem;cursor:pointer;padding:4px 0}
+.disc-back[disabled]{visibility:hidden}
+.res-head{display:flex;gap:18px;align-items:center}
+.badge{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:2.4rem;color:#fff;flex:none}
+.res-head small{color:var(--accent);font-weight:600;font-size:.8rem}
+.res-head h3{font-size:1.5rem}
+.res-head p{color:var(--muted)}
+.bars{display:grid;gap:10px;margin:26px 0}
+.row{display:grid;grid-template-columns:170px 1fr 44px;gap:12px;align-items:center;font-size:.9rem;font-weight:600}
+.track{height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;border-radius:9px;width:0;transition:width .9s}
+.row em{font-style:normal;text-align:end;color:var(--muted);font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cols>div{background:var(--paper);border-radius:14px;padding:18px;min-width:0}
+.cols h4{font-family:var(--display);font-size:.95rem;margin-bottom:8px}
+.cols ul{padding-inline-start:18px;color:var(--muted);font-size:.9rem;display:grid;gap:5px}
+.disc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn-plain{font:inherit;font-family:var(--display);font-weight:600;background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:10px;padding:13px 22px;cursor:pointer}
+.note{font-size:.8rem;color:var(--muted);margin-top:16px}
+/* values cards */
+.cvc{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.cvc>*{min-width:0}
+.cvc ul.feat{list-style:none;padding:0;display:grid;gap:8px;margin:6px 0 10px}
+.cvc ul.feat li{border:1px solid rgba(234,242,240,.2);border-radius:10px;padding:10px 14px;font-size:.95rem}
+.paid{align-self:flex-start;border:1px solid #F0B03A;color:#F0B03A;border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600}
+.deckbox{border:1px solid rgba(240,176,58,.35);border-radius:22px;padding:22px}
+.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:14px}
+.levels span{background:#F0B03A;color:#1A1300;font-weight:700;font-size:.66rem;text-align:center;border-radius:6px;padding:7px 2px}
+.deck{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.deck div{background:#fff;color:#0D272D;border:2px solid #F0B03A;border-radius:10px;min-height:70px;display:grid;place-items:center;text-align:center;padding:8px;font-weight:700;font-size:.84rem;line-height:1.3}
+.deck .lock{background:repeating-linear-gradient(135deg,#E9EEEC 0 8px,#DCE3E1 8px 16px);border-color:#C9D3D0;color:#7B8D8F}
+.more{text-align:center;margin-top:14px;color:var(--deep-muted);font-size:.9rem}
+.more b{color:#F0B03A;font-family:var(--display);font-size:1.2rem}
+/* kayan + contact */
+.kayan{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.kayan>*{min-width:0}
+.kayan .word{font-family:var(--display);font-weight:800;font-size:2rem;letter-spacing:.1em}
+.kayan .btns{display:flex;flex-direction:column;gap:10px}
+.info{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 28px;width:100%;margin-top:10px}
+.info li{padding:12px 0;border-top:1px solid rgba(234,242,240,.16);display:flex;flex-direction:column}
+.info small{color:#F0B03A;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.info a{text-decoration:none}
+.close .cta{margin-top:4px}
+.close .btn{color:var(--deep-ink)}
+.close .btn.solid{color:var(--accent-ink)}
+.wa-float{position:fixed;bottom:18px;inset-inline-end:18px;z-index:30;background:#1FA765;color:#fff;border-radius:999px;padding:11px 18px;font-size:.85rem;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+@media (max-width:820px){
+  .story,.cvc,.kayan{grid-template-columns:1fr}
+  .trio,.cols{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .quads{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:100px 1fr 40px;font-size:.82rem}
+  .disc-card{padding:22px}
+  .bridge i{flex-basis:100%;order:3}
+}
 </style>
 </head>
 <body>
 
-<div class="offer">
-  <span class="en">Free: get your CV analysed in minutes on KAYAN. <a href="https://kayancv.com" target="_blank" rel="noopener">Try it</a></span>
-  <span class="ar">مجانًا: حلّل سيرتك الذاتية في دقائق على KAYAN. <a href="https://kayancv.com" target="_blank" rel="noopener">جرّب الآن</a></span>
-</div>
-
+<div class="offer"><span class="en">Free: discover your DISC style in 3 minutes. <a href="#disc">Take the test</a></span><span class="ar">مجانًا: اكتشف نمط شخصيتك DISC في 3 دقائق. <a href="#disc">ابدأ الاختبار</a></span></div>
 <header class="wrap bar">
   <a class="brand" href="#top"><svg class="logo" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Mohamed Mokhtar logo"><rect width="40" height="40" rx="10" fill="var(--deep)"/><path d="M9 30V15l11 11 11-11v15" fill="none" stroke="#EAF2F0" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="11.5" r="3.4" fill="#F0B03A"/></svg><span class="en">Mohamed Mokhtar</span><span class="ar">محمد مختار</span></a>
   <nav>
-    <a class="hide" href="#programmes"><span class="en">Programmes</span><span class="ar">البرامج</span></a>
-    <a class="hide" href="#method"><span class="en">Method</span><span class="ar">المنهج</span></a>
+    <a class="hide" href="#services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
+    <a class="hide" href="#perspective"><span class="en">My view</span><span class="ar">وجهة نظري</span></a>
+    <a class="hide" href="#approach"><span class="en">Approach</span><span class="ar">منهجيتي</span></a>
+    <a class="hide" href="#disc"><span class="en">DISC test</span><span class="ar">اختبار DISC</span></a>
     <a class="hide" href="#about"><span class="en">About</span><span class="ar">من أنا</span></a>
-    <a class="hide" href="#resources"><span class="en">Free resources</span><span class="ar">مصادر مجانية</span></a>
     <button class="lang" id="lang-toggle" type="button" aria-label="Switch language">عربي</button>
     <a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book a call</span><span class="ar">احجز جلسة</span></a>
   </nav>
 </header>
-
 <main id="top">
-
 <div class="wrap hero">
   <div>
-    <div class="eyebrow"><span class="en">Career coaching · UAE</span><span class="ar">كوتشينج مهني · الإمارات</span></div>
-    <h1><span class="en">Your next chapter starts with clarity.</span><span class="ar">فصلك القادم يبدأ بالوضوح.</span></h1>
-    <p class="lead">
-      <span class="en">I coach fresh graduates and early-career professionals in the UAE to know themselves, choose a direction and land the job.</span>
-      <span class="ar">أساعد حديثي التخرج والمهنيين في بداية مسارهم في الإمارات على معرفة أنفسهم، اختيار اتجاههم، والحصول على الوظيفة.</span>
-    </p>
+    <div class="eyebrow"><span class="en">Your next chapter starts with clarity</span><span class="ar">خطوتك القادمة تبدأ بالوضوح</span></div>
+    <h1><span class="en">Build a career that moves you forward.</span><span class="ar">ابنِ مسارًا مهنيًا يقودك إلى الأمام.</span></h1>
+    <p class="lead"><span class="en">I help fresh graduates and professionals, wherever they are, gain career clarity, communicate their value, and take confident steps toward meaningful opportunities.</span><span class="ar">أساعد حديثي التخرج والمهنيين أينما كانوا على اكتشاف وضوحهم المهني، وإظهار قيمتهم، واتخاذ خطوات واثقة نحو فرص مناسبة.</span></p>
     <div class="cta">
-      <a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book a call</span><span class="ar">احجز جلسة</span></a>
-      <a class="btn" href="#programmes"><span class="en">See the programmes</span><span class="ar">شاهد البرامج</span></a>
+      <a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book a coaching session</span><span class="ar">احجز جلسة كوتشنج</span></a>
+      <a class="btn" href="#services"><span class="en">Explore services</span><span class="ar">اكتشف الخدمات</span></a>
     </div>
-    <p class="byline">
-      <span class="en"><b>Mohamed Mokhtar</b> · ICF ACC Career Coach · ICF UAE Chapter Ambassador</span>
-      <span class="ar"><b>محمد مختار</b> · كارير كوتش معتمد ICF ACC · سفير ICF UAE Chapter</span>
-    </p>
+    <p class="byline"><span class="en"><b>ICF ACC</b> Credentialed Coach · HR &amp; Talent Development · Online &amp; in person</span><span class="ar">كوتش معتمد <b>ICF ACC</b> · الموارد البشرية وتطوير المواهب · أونلاين وحضوري</span></p>
   </div>
   <figure class="portrait">
     <img src="photo.jpg" alt="Mohamed Mokhtar, career coach" width="900" height="1200">
     <em>ICF ACC</em>
     <strong><span class="en">Mohamed Mokhtar</span><span class="ar">محمد مختار</span></strong>
-    <span><span class="en">Career Coach, UAE</span><span class="ar">كارير كوتش، الإمارات</span></span>
+    <span><span class="en">Career Coach · Abu Dhabi, UAE</span><span class="ar">كارير كوتش · أبوظبي، الإمارات</span></span>
   </figure>
 </div>
 
-<div class="proof"><div class="wrap">
-  <ul>
-    <li><b>ICF ACC</b><span><span class="en">Associate Certified Coach, International Coaching Federation</span><span class="ar">كوتش معتمد من الاتحاد الدولي للكوتشينج</span></span></li>
-    <li><b class="ltr">9,700+</b><span><span class="en">subscribers to my newsletter, From the Hiring Desk</span><span class="ar">مشترك في نشرتي From the Hiring Desk</span></span></li>
-    <li><b>ICF UAE</b><span><span class="en">Chapter Memberships Ambassador</span><span class="ar">سفير العضويات في فرع الإمارات</span></span></li>
-  </ul>
-</div></div>
+<div class="proof"><div class="wrap"><ul>
+  <li><b>ICF ACC</b><span><span class="en">Associate Certified Coach, International Coaching Federation</span><span class="ar">كوتش معتمد من الاتحاد الدولي للكوتشينج</span></span></li>
+  <li><b class="ltr">9,700+</b><span><span class="en">subscribers to my newsletter, From the Hiring Desk</span><span class="ar">مشترك في نشرتي From the Hiring Desk</span></span></li>
+  <li><b>ICF UAE</b><span><span class="en">Chapter Memberships Ambassador</span><span class="ar">سفير العضويات في فرع الإمارات</span></span></li>
+</ul></div></div>
 
-<section id="why"><div class="wrap">
+<section id="services"><div class="wrap">
   <div class="head">
-    <div class="eyebrow"><span class="en">The problem</span><span class="ar">المشكلة</span></div>
-    <h2><span class="en">People deserve more than random career advice.</span><span class="ar">الناس يستحقون أكثر من نصائح مهنية عشوائية.</span></h2>
+    <div class="eyebrow"><span class="en">How I can help</span><span class="ar">كيف أستطيع مساعدتك</span></div>
+    <h2><span class="en">Career support for every next step.</span><span class="ar">دعم مهني لكل خطوة قادمة.</span></h2>
+    <p class="muted"><span class="en">Whether you are choosing a direction, looking for your first opportunity, or considering a career change, we work on the clarity and actions that move you forward.</span><span class="ar">سواء كنت تختار تخصصك، أو تبحث عن أول فرصة عمل، أو تفكر في تغيير مسارك، نعمل معًا على الوصول إلى الوضوح والخطوات التي تحركك للأمام.</span></p>
   </div>
-  <div class="versus">
-    <div class="before">
-      <h3><span class="en">Most graduates</span><span class="ar">أغلب الخريجين</span></h3>
-      <ul>
-        <li><span class="en">Send the same CV to a hundred jobs</span><span class="ar">يرسلون نفس السيرة الذاتية لمئة وظيفة</span></li>
-        <li><span class="en">Are unsure which role really fits them</span><span class="ar">لا يعرفون أي وظيفة تناسبهم فعلًا</span></li>
-        <li><span class="en">Walk into interviews unprepared</span><span class="ar">يدخلون المقابلات دون تحضير</span></li>
-        <li><span class="en">Get advice from everyone and direction from no one</span><span class="ar">يسمعون نصائح من الجميع ولا يجدون اتجاهًا</span></li>
-      </ul>
+  <div class="grid"><div class="card"><h3><span class="en">Career Discovery</span><span class="ar">اكتشاف المسار المهني</span></h3><p><span class="en">Understand your strengths, interests, values and options to make a more informed career decision.</span><span class="ar">اكتشف نقاط قوتك واهتماماتك وقيمك والخيارات المتاحة لتتخذ قرارًا مهنيًا أكثر وعيًا.</span></p><span class="tag"><span class="en">Students &amp; graduates</span><span class="ar">للطلاب والخريجين</span></span></div><div class="card"><h3><span class="en">First Job Strategy</span><span class="ar">استراتيجية الحصول على أول وظيفة</span></h3><p><span class="en">Build a focused job-search plan, identify suitable roles, and approach your target job market with direction.</span><span class="ar">ضع خطة بحث عن عمل واضحة، وحدد الوظائف المناسبة، وتعامل مع سوق العمل المستهدف باتجاه محدد.</span></p><span class="tag"><span class="en">Fresh graduates</span><span class="ar">حديثو التخرج</span></span></div><div class="card"><h3><span class="en">CV &amp; LinkedIn Positioning</span><span class="ar">تطوير السيرة الذاتية وLinkedIn</span></h3><p><span class="en">Present your experience, achievements and professional value in a clear and compelling way.</span><span class="ar">اعرض خبراتك وإنجازاتك وقيمتك المهنية بطريقة واضحة ومؤثرة.</span></p><span class="tag"><span class="en">All career stages</span><span class="ar">لكل المراحل المهنية</span></span></div><div class="card"><h3><span class="en">Interview Preparation</span><span class="ar">الاستعداد للمقابلات الشخصية</span></h3><p><span class="en">Practise communicating your strengths, structuring your answers, and showing up with confidence.</span><span class="ar">تدرّب على عرض نقاط قوتك وتنظيم إجاباتك والظهور بثقة في المقابلات.</span></p><span class="tag"><span class="en">Job seekers</span><span class="ar">للباحثين عن عمل</span></span></div><div class="card"><h3><span class="en">Career Transition</span><span class="ar">الانتقال والتغيير المهني</span></h3><p><span class="en">Explore a new direction, evaluate your options, and create a realistic transition plan.</span><span class="ar">استكشف اتجاهًا جديدًا، وقيّم خياراتك، وضع خطة واقعية للانتقال المهني.</span></p><span class="tag"><span class="en">Professionals</span><span class="ar">لأصحاب الخبرة</span></span></div><div class="card"><h3><span class="en">Career Coaching Programs</span><span class="ar">برامج الكارير كوتشنج</span></h3><p><span class="en">Structured one-to-one and group programmes designed around practical career goals.</span><span class="ar">برامج فردية وجماعية منظمة، تُصمم حول أهداف مهنية عملية وواضحة.</span></p><span class="tag"><span class="en">Individuals &amp; groups</span><span class="ar">أفراد ومجموعات</span></span></div></div>
+</div></section>
+
+<section id="perspective" style="padding-top:0"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow"><span class="en">My perspective</span><span class="ar">وجهة نظري</span></div>
+    <p class="quote-xl"><span class="en">A job isn’t the goal. It’s the result.</span><span class="ar">الوظيفة ليست الهدف… بل هي نتيجة.</span></p>
+    <p class="muted"><span class="en">And that result only comes when a person has inner clarity, confidence in their abilities, and a path they know exactly where it leads.</span><span class="ar">والنتيجة لا تتحقق إلا عندما يمتلك الإنسان وضوحًا داخليًا، وثقة في قدراته، ومسارًا يعرف جيدًا إلى أين يقوده.</span></p>
+  </div>
+  <div class="story">
+    <ul class="stats">
+      <li><b><span class="en">Thousands</span><span class="ar">آلاف</span></b><span><span class="en">of CVs reviewed</span><span class="ar">السير الذاتية</span></span></li>
+      <li><b><span class="en">Hundreds</span><span class="ar">مئات</span></b><span><span class="en">of interviews</span><span class="ar">المقابلات</span></span></li>
+      <li><b><span class="en">Dozens</span><span class="ar">عشرات</span></b><span><span class="en">of unfinished career stories</span><span class="ar">القصص المهنية التي لم تكتمل</span></span></li>
+    </ul>
+    <p><span class="en">Through my journey in HR and professional training, I came to one important truth: people don’t just need a job. They need clarity, confidence and a plan. A job can be gained today and lost tomorrow, but clarity tells you who you are and where you want to go, and it builds the confidence to grow your career step by step.</span><span class="ar">خلال رحلتي في مجال الموارد البشرية والتدريب المهني، أدركت حقيقة واحدة مهمّة: الناس لا تحتاج فقط إلى وظيفة… بل تحتاج إلى وضوح وثقة وخطة. فالوظيفة قد تحصل عليها اليوم وتتركها غدًا، أمّا الوضوح فهو ما يجعلك تعرف من أنت وما الذي تريد الوصول إليه، وهو ما يولّد داخلك الثقة التي تبني بها مستقبلك المهني خطوة بعد خطوة.</span></p>
+  </div>
+  <div class="trio">
+    <div><h3><span class="en">Clarity</span><span class="ar">الوضوح</span></h3><p><span class="en">Know who you are and what you want.</span><span class="ar">أن تعرف من أنت وماذا تريد.</span></p></div>
+    <div><h3><span class="en">Confidence</span><span class="ar">الثقة</span></h3><p><span class="en">Believe in your abilities and show them.</span><span class="ar">أن تؤمن بقدراتك وتعرف كيف تُظهرها.</span></p></div>
+    <div><h3><span class="en">A plan</span><span class="ar">الخطة</span></h3><p><span class="en">A path that leads you, step by step.</span><span class="ar">مسار يقودك خطوة بخطوة.</span></p></div>
+  </div>
+
+  <div class="sub">
+    <h3><span class="en">A career is a journey of awareness</span><span class="ar">المسار المهني رحلة وعي</span></h3>
+    <p><span class="en">In a world where jobs and skills change faster than we imagine, a career is no longer about picking the right job. It’s a journey that starts with knowing yourself and ends with making an impact. That’s where my real passion for career coaching began: helping people build a path that fits them, reflects their values and lets them make the right career decisions.</span><span class="ar">في عالم تتغير فيه الوظائف والمهارات أسرع مما نتخيل، لم يعد المسار المهني مجرد اختيار وظيفة مناسبة، بل رحلة وعي تبدأ من معرفة الذات وتنتهي بتحقيق الأثر. ومن هنا بدأ شغفي الحقيقي بالكوتشنغ المهني: أن أساعد الناس على بناء «مسار» يشبههم، ويعبّر عن قيمهم، ويمنحهم القدرة على اتخاذ قرارات مهنية صحيحة.</span></p>
+  </div>
+
+  <div class="sub">
+    <h3><span class="en">The gap I see every day</span><span class="ar">الفجوة التي أراها كل يوم</span></h3>
+    <p class="muted"><span class="en">In my sessions with graduates and professionals, I see a big gap between what people want and what the job market expects:</span><span class="ar">من خلال جلساتي مع الخريجين والمهنيين، لاحظت فجوة كبيرة بين ما يريده الفرد وما يتوقعه سوق العمل:</span></p>
+    <div class="grid">
+      <div class="card"><p style="color:var(--ink)"><span class="en">Some have strong skills but don’t know how to present themselves.</span><span class="ar">البعض يملك مهارات قوية لكنه لا يعرف كيف يعرض نفسه.</span></p></div>
+      <div class="card"><p style="color:var(--ink)"><span class="en">Some have big dreams but are missing the compass to guide them.</span><span class="ar">البعض لديه أحلام كبيرة لكنه يفتقد البوصلة التي توجهه.</span></p></div>
+      <div class="card"><p style="color:var(--ink)"><span class="en">Others move from job to job without understanding why they never feel fulfilled.</span><span class="ar">وآخرون يتنقلون بين وظائف متعددة دون أن يفهموا لماذا لا يشعرون بالرضا.</span></p></div>
     </div>
-    <div class="after">
-      <h3><span class="en">With coaching</span><span class="ar">مع الكوتشينج</span></h3>
-      <ul>
-        <li><span class="en">A clear picture of your strengths and where they fit</span><span class="ar">صورة واضحة لنقاط قوتك وأين تناسب</span></li>
-        <li><span class="en">A short list of roles worth going after</span><span class="ar">قائمة قصيرة بوظائف تستحق السعي</span></li>
-        <li><span class="en">A CV, LinkedIn profile and story that say the same thing</span><span class="ar">سيرة ذاتية ولينكدإن وقصة مهنية برسالة واحدة</span></li>
-        <li><span class="en">Interview practice with honest feedback</span><span class="ar">تدريب على المقابلات بتغذية راجعة صريحة</span></li>
-      </ul>
-    </div>
+    <div class="bridge"><b><span class="en">Who am I?</span><span class="ar">من أنا؟</span></b><i>Career coaching</i><b><span class="en">Where am I heading?</span><span class="ar">إلى أين أتجه؟</span></b></div>
+    <p><span class="en">Career coaching is the bridge between the two. It isn’t a quick consultation or ready-made advice. It’s a deep process that helps you discover your strengths, set your career priorities and strengthen your personal brand in a competitive market.</span><span class="ar">وهنا يأتي دور الـ Career Coaching كجسر يربط بين السؤالين. هو ليس استشارة سريعة أو نصائح جاهزة، بل عملية عميقة تساعدك على اكتشاف نقاط قوتك، وتحديد أولوياتك المهنية، وتقوية علامتك الشخصية في سوق تنافسي.</span></p>
+  </div>
+
+  <div class="sub">
+    <h3><span class="en">When you understand yourself</span><span class="ar">عندما تفهم ذاتك جيدًا</span></h3>
+    <ul class="checks">
+      <li><span class="en">You choose the right environment</span><span class="ar">تختار البيئة المناسبة</span></li>
+      <li><span class="en">You negotiate with confidence</span><span class="ar">تتفاوض بثقة</span></li>
+      <li><span class="en">You develop your skills smartly</span><span class="ar">تطوّر مهاراتك بذكاء</span></li>
+      <li><span class="en">You stand out in your path</span><span class="ar">تتميّز في مسارك</span></li>
+    </ul>
+    <p class="muted"><span class="en">And when the picture is clear, decisions get easier, progress gets closer, and the future becomes more real and less foggy.</span><span class="ar">وعندما تتضح الصورة، يصبح اتخاذ القرار أسهل، والتقدّم أقرب، والمستقبل أكثر واقعية وأقل ضبابية.</span></p>
+  </div>
+
+  <div class="mission">
+    <div class="eyebrow"><span class="en">My mission</span><span class="ar">مهمتي</span></div>
+    <p><span class="en">To empower young people and professionals to build a career that truly fits them: one that respects their values, strengthens their abilities and raises their chances of success in a market that doesn’t forgive the unprepared. That’s why I share my experience: to give people the tools to map their own way with confidence and awareness.</span><span class="ar">تمكين الشباب والمهنيين من بناء مسار مهني يناسبهم حقًا؛ مسار يحترم قيمهم، ويعزز قدراتهم، ويرفع فرصهم في النجاح في سوق لا يرحم غير الجاهزين. لذلك أشارك تجاربي وخبراتي، لأمنح الآخرين الأدوات التي تساعدهم على رسم طريقهم بثقة ووعي.</span></p>
+    <div class="sign">Mohamed Mokhtar</div>
   </div>
 </div></section>
 
-<section id="programmes" style="padding-top:0"><div class="wrap">
+<section id="approach" class="band"><div class="wrap">
   <div class="head">
-    <div class="eyebrow"><span class="en">Programmes</span><span class="ar">البرامج</span></div>
-    <h2><span class="en">Three ways to work with me</span><span class="ar">ثلاث طرق للعمل معي</span></h2>
-  </div>
-  <div class="grid">
-    <div class="card flag">
-      <span class="tag"><span class="en">For graduates</span><span class="ar">للخريجين</span></span>
-      <h3><span class="en">4-Week Graduate Programme</span><span class="ar">برنامج الخريجين في 4 أسابيع</span></h3>
-      <p><span class="en">A structured month that takes you from "I don't know where to start" to applying with a plan.</span><span class="ar">شهر منظّم ينقلك من «لا أعرف من أين أبدأ» إلى التقديم بخطة واضحة.</span></p>
-      <ul class="meta">
-        <li><span class="en">4 weeks</span><span class="ar">4 أسابيع</span></li>
-        <li><span class="en">Group sessions</span><span class="ar">جلسات جماعية</span></li>
-        <li><span class="en">1:1 sessions</span><span class="ar">جلسات فردية</span></li>
-      </ul>
-    </div>
-    <div class="card">
-      <span class="tag"><span class="en">For individuals</span><span class="ar">للأفراد</span></span>
-      <h3><span class="en">1:1 Career Coaching</span><span class="ar">كوتشينج مهني فردي</span></h3>
-      <p><span class="en">Private sessions on the question in front of you: direction, a first job, a move, or growing where you are.</span><span class="ar">جلسات خاصة حول سؤالك الحالي: الاتجاه، أول وظيفة، الانتقال، أو النمو في مكانك.</span></p>
-      <ul class="meta">
-        <li><span class="en">Private</span><span class="ar">خاص</span></li>
-        <li><span class="en">English or Arabic</span><span class="ar">عربي أو إنجليزي</span></li>
-      </ul>
-    </div>
-    <div class="card">
-      <span class="tag"><span class="en">For universities</span><span class="ar">للجامعات</span></span>
-      <h3><span class="en">Workshops and Talks</span><span class="ar">ورش ومحاضرات</span></h3>
-      <p><span class="en">Job-readiness sessions for final-year students and career centres across the UAE.</span><span class="ar">جلسات جاهزية لسوق العمل لطلاب السنة الأخيرة ومراكز الإرشاد المهني في الإمارات.</span></p>
-      <ul class="meta">
-        <li><span class="en">On campus or online</span><span class="ar">في الجامعة أو أونلاين</span></li>
-      </ul>
-    </div>
-  </div>
-</div></section>
-
-<section id="method" class="band"><div class="wrap">
-  <div class="head">
-    <div class="eyebrow"><span class="en">Method</span><span class="ar">المنهج</span></div>
-    <h2><span class="en">From graduation to first job, in four steps</span><span class="ar">من التخرج إلى أول وظيفة في أربع خطوات</span></h2>
+    <div class="eyebrow"><span class="en">My coaching approach</span><span class="ar">منهجيتي في الكوتشنج</span></div>
+    <h2><span class="en">From feeling stuck to moving with intention.</span><span class="ar">من الحيرة إلى التحرك بوعي.</span></h2>
+    <p class="muted"><span class="en">A thoughtful process that starts with you, with no generic checklist.</span><span class="ar">عملية تبدأ منك أنت، وليس بقائمة نصائح عامة لا تناسب الجميع.</span></p>
   </div>
   <ol class="steps">
-    <li><h3><span class="en">Clarity</span><span class="ar">الوضوح</span></h3><p><span class="en">Who you are, what you are good at, what you want.</span><span class="ar">من أنت، ما الذي تجيده، وما الذي تريده.</span></p></li>
-    <li><h3><span class="en">Direction</span><span class="ar">الاتجاه</span></h3><p><span class="en">The roles and fields that fit you in the UAE market.</span><span class="ar">الوظائف والمجالات المناسبة لك في سوق الإمارات.</span></p></li>
-    <li><h3><span class="en">Tools</span><span class="ar">الأدوات</span></h3><p><span class="en">CV, LinkedIn profile and a way of applying that works.</span><span class="ar">سيرة ذاتية ولينكدإن وطريقة تقديم فعّالة.</span></p></li>
-    <li><h3><span class="en">Interview</span><span class="ar">المقابلة</span></h3><p><span class="en">Practice until you know what to say and why.</span><span class="ar">تدريب حتى تعرف ماذا تقول ولماذا.</span></p></li>
+    <li><h3><span class="en">Understand</span><span class="ar">نفهم وضعك</span></h3><p><span class="en">Explore your current situation, priorities, strengths, and the challenge you want to work through.</span><span class="ar">نستكشف وضعك الحالي وأولوياتك ونقاط قوتك والتحدي الذي تريد العمل عليه.</span></p></li>
+    <li><h3><span class="en">Get clear</span><span class="ar">نصل إلى الوضوح</span></h3><p><span class="en">Identify meaningful options and define what progress would look like for you.</span><span class="ar">نحدد الخيارات المناسبة ونوضح شكل التقدم الذي تريد الوصول إليه.</span></p></li>
+    <li><h3><span class="en">Take action</span><span class="ar">نبدأ التنفيذ</span></h3><p><span class="en">Turn insight into practical next steps, experiments, and a plan you can own.</span><span class="ar">نحوّل ما توصلنا إليه إلى خطوات عملية وتجارب وخطة تستطيع الالتزام بها.</span></p></li>
   </ol>
+</div></section>
+
+<section id="disc"><div class="wrap">
+  <div class="head">
+    <div class="eyebrow"><span class="en">Free personality tool</span><span class="ar">أداة مجانية لاكتشاف الشخصية</span></div>
+    <h2><span class="en">Discover your DISC style.</span><span class="ar">اكتشف نمط شخصيتك DISC.</span></h2>
+    <p class="muted"><span class="en">12 quick questions, about 3 minutes. For each one, choose the statement that sounds most like you at work.</span><span class="ar">12 سؤال سريع في حوالي 3 دقائق. في كل سؤال اختر العبارة الأقرب لك في العمل.</span></p>
+  </div>
+  <div class="disc-card">
+    <div id="discStart">
+      <div class="quads">
+        <div class="qd"><b>D</b><span><span class="en">Dominance</span><span class="ar">الحسم</span></span></div>
+        <div class="qi"><b>I</b><span><span class="en">Influence</span><span class="ar">التأثير</span></span></div>
+        <div class="qs"><b>S</b><span><span class="en">Steadiness</span><span class="ar">الثبات</span></span></div>
+        <div class="qc"><b>C</b><span><span class="en">Conscientiousness</span><span class="ar">الدقة</span></span></div>
+      </div>
+      <button class="btn solid" id="discGo" type="button" style="cursor:pointer"><span class="en">Start the test</span><span class="ar">ابدأ الاختبار</span></button>
+    </div>
+    <div id="discQuiz" hidden>
+      <div class="disc-top"><span id="discCount"></span><div class="disc-prog"><i id="discBar"></i></div></div>
+      <h3 id="discQ"></h3>
+      <div id="discOpts" class="disc-opts"></div>
+      <button class="disc-back" id="discBack" type="button"><span class="en">Back</span><span class="ar">رجوع</span></button>
+    </div>
+    <div id="discResult" hidden>
+      <div class="res-head"><div class="badge" id="discLetter">D</div><div><small><span class="en">Your primary style</span><span class="ar">نمطك الأساسي</span></small><h3 id="discName"></h3><p id="discTag"></p></div></div>
+      <div id="discBars" class="bars"></div>
+      <div class="cols">
+        <div><h4><span class="en">Your strengths</span><span class="ar">نقاط قوتك</span></h4><ul id="discStr"></ul></div>
+        <div><h4><span class="en">Watch out for</span><span class="ar">انتبه إلى</span></h4><ul id="discGrow"></ul></div>
+        <div><h4><span class="en">Roles that often fit</span><span class="ar">أدوار تناسبك غالباً</span></h4><ul id="discRoles"></ul></div>
+      </div>
+      <div class="disc-actions">
+        <a class="btn solid" id="discWa" href="https://wa.me/971581115890" target="_blank" rel="noopener"><span class="en">Discuss my result with Mohamed</span><span class="ar">ناقش نتيجتي مع محمد</span></a>
+        <button class="btn-plain" id="discAgain" type="button"><span class="en">Retake the test</span><span class="ar">أعد الاختبار</span></button>
+      </div>
+      <p class="note"><span class="en">This is a short self-reflection tool based on the DISC model, not a certified assessment. Use it as a starting point for a coaching conversation.</span><span class="ar">هذه أداة قصيرة للتأمل الذاتي مبنية على نموذج DISC، وليست تقييماً معتمداً. استخدمها كبداية لجلسة كوتشنج.</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="values-cards" class="band"><div class="wrap cvc">
+  <div class="stack">
+    <span class="paid"><span class="en">Premium session</span><span class="ar">جلسة مدفوعة</span></span>
+    <h2><span class="en">Career Values Cards</span><span class="ar">بطاقات القيم المهنية</span></h2>
+    <p class="muted"><span class="en">What really matters to you at work? In this guided session, you sort 54 career-value cards (like independence, security, creativity and work-life balance) into five levels, from “Always valued” to “Never valued”. Together we turn your top values into clear criteria for choosing your next role, company or career path.</span><span class="ar">ما الذي يهمك فعلاً في العمل؟ في هذه الجلسة الموجّهة ترتّب 54 بطاقة من القيم المهنية، مثل الاستقلال والأمان والإبداع والتوازن بين الحياة والعمل، على خمس مستويات من «مهم دائماً» إلى «غير مهم أبداً». ثم نحوّل أهم قيمك معاً إلى معايير واضحة لاختيار وظيفتك أو شركتك أو مسارك القادم.</span></p>
+    <ul class="feat">
+      <li><span class="en">54 Arabic career-value cards</span><span class="ar">54 بطاقة قيم مهنية باللغة العربية</span></li>
+      <li><span class="en">Your top 5 career values, clearly ranked</span><span class="ar">أهم 5 قيم مهنية لديك مرتبة بوضوح</span></li>
+      <li><span class="en">A personal decision guide for your next move</span><span class="ar">دليل شخصي لاتخاذ قرارك المهني القادم</span></li>
+      <li><span class="en">One-to-one, online or in person</span><span class="ar">جلسة فردية، أونلاين أو حضورياً</span></li>
+    </ul>
+    <div><a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book this session</span><span class="ar">احجز هذه الجلسة</span></a></div>
+    <p class="note" style="color:var(--deep-muted)"><span class="en">Available only as part of a paid coaching session. Contact me for details and pricing.</span><span class="ar">متاحة فقط ضمن جلسة كوتشنج مدفوعة. تواصل معي لمعرفة التفاصيل والأسعار.</span></p>
+  </div>
+  <div class="deckbox" aria-hidden="true">
+    <div class="levels"><span><span class="en">Always</span><span class="ar">دائماً</span></span><span><span class="en">Often</span><span class="ar">غالباً</span></span><span><span class="en">Sometimes</span><span class="ar">أحياناً</span></span><span><span class="en">Seldom</span><span class="ar">نادراً</span></span><span><span class="en">Never</span><span class="ar">أبداً</span></span></div>
+    <div class="deck">
+      <div><span class="en">Independence</span><span class="ar">الاستقلال</span></div><div><span class="en">Security</span><span class="ar">الأمان</span></div><div><span class="en">Creativity</span><span class="ar">الإبداع</span></div>
+      <div><span class="en">Work-Life Balance</span><span class="ar">التوازن بين الحياة والعمل</span></div><div><span class="en">Helping Others</span><span class="ar">مساعدة الآخرين</span></div><div><span class="en">Fast Learning</span><span class="ar">التعلم السريع</span></div>
+      <div class="lock"></div><div class="lock"></div><div class="lock"></div>
+    </div>
+    <div class="more"><b class="ltr">+48</b> <span class="en">more cards in the session</span><span class="ar">بطاقة أخرى داخل الجلسة</span></div>
+  </div>
 </div></section>
 
 <section id="about"><div class="wrap about">
   <div class="stack">
-    <div class="eyebrow"><span class="en">About</span><span class="ar">من أنا</span></div>
-    <h2><span class="en">Meet your coach</span><span class="ar">تعرّف على مدرّبك</span></h2>
+    <div class="eyebrow"><span class="en">A little about me</span><span class="ar">نبذة عني</span></div>
+    <h2><span class="en">People deserve more than random career advice.</span><span class="ar">كل شخص يستحق أكثر من نصائح مهنية عشوائية.</span></h2>
     <ul class="creds">
       <li><b>ICF ACC</b><span><span class="en">Associate Certified Coach</span><span class="ar">كوتش معتمد</span></span></li>
       <li><b>ICF UAE Chapter</b><span><span class="en">Memberships Ambassador</span><span class="ar">سفير العضويات</span></span></li>
-      <li><b>From the Hiring Desk</b><span><span class="en">LinkedIn newsletter, 9,700+ subscribers</span><span class="ar">نشرة على لينكدإن، أكثر من 9,700 مشترك</span></span></li>
+      <li><b><span class="en">HR Professional</span><span class="ar">متخصص موارد بشرية</span></b><span><span class="en">Training &amp; Development</span><span class="ar">التدريب والتطوير</span></span></li>
+      <li><b><span class="en">Local &amp; global markets</span><span class="ar">أسواق العمل المحلية والعالمية</span></b><span><span class="en">Arabic &amp; English</span><span class="ar">العربية والإنجليزية</span></span></li>
     </ul>
   </div>
   <div class="stack">
-    <p>
-      <span class="en">I'm Mohamed Mokhtar, an ICF-credentialed career coach based in the UAE. My background is in human resources, training and development, and business, so I have spent years on the hiring side of the table and know how candidates are really chosen.</span>
-      <span class="ar">أنا محمد مختار، كارير كوتش معتمد من ICF ومقيم في الإمارات. خلفيتي في الموارد البشرية والتدريب والتطوير والأعمال، وقضيت سنوات على جهة التوظيف من الطاولة وأعرف كيف يُختار المرشحون فعلًا.</span>
-    </p>
-    <p>
-      <span class="en">I started working in startups at a young age and have trained many people in their careers since. Today my focus is helping graduates in the UAE discover themselves and land their first job, and working with universities to get students ready before they graduate.</span>
-      <span class="ar">بدأت العمل في الشركات الناشئة في سنّ صغيرة ودرّبت الكثيرين في مسارهم المهني. تركيزي اليوم مساعدة الخريجين في الإمارات على اكتشاف أنفسهم والحصول على أول وظيفة، والعمل مع الجامعات لتجهيز الطلاب قبل التخرج.</span>
-    </p>
-    <blockquote><span class="en">Build a career that moves you forward.</span><span class="ar">ابنِ مسارًا مهنيًا يدفعك للأمام.</span></blockquote>
+    <p><span class="en">I’m Mohamed Mokhtar, an ICF ACC Career Coach and HR professional. My experience across human resources, training and development, and business environments shapes the way I support people through career decisions.</span><span class="ar">أنا محمد مختار، كوتش مهني معتمد من ICF بمستوى ACC ومتخصص في الموارد البشرية. خبرتي في الموارد البشرية والتدريب والتطوير وبيئات الأعمال تشكل الطريقة التي أساعد بها الأشخاص على اتخاذ قراراتهم المهنية.</span></p>
+    <p><span class="en">My focus is especially on university students, fresh graduates, and professionals who want to understand where they are, what matters to them, and what a meaningful next step could look like.</span><span class="ar">أركز بشكل خاص على طلاب الجامعات وحديثي التخرج والمهنيين الذين يريدون فهم وضعهم الحالي، وما يهمهم، وما الخطوة القادمة المناسبة لهم.</span></p>
+    <div><a class="btn" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Let’s talk about your goals</span><span class="ar">لنتحدث عن أهدافك</span></a></div>
   </div>
 </div></section>
 
-<section id="resources" class="res" style="padding-top:0"><div class="wrap">
-  <div class="head">
-    <div class="eyebrow"><span class="en">Free resources</span><span class="ar">مصادر مجانية</span></div>
-    <h2><span class="en">Start today, at no cost</span><span class="ar">ابدأ اليوم دون تكلفة</span></h2>
-  </div>
-  <div class="grid">
-    <a class="card" href="https://kayancv.com" target="_blank" rel="noopener">
-      <h3>KAYAN</h3>
-      <p><span class="en">Free AI career platform in English and Arabic: CV analysis, CV building and mock interviews.</span><span class="ar">منصة مهنية مجانية بالذكاء الاصطناعي بالعربية والإنجليزية: تحليل وبناء السيرة الذاتية ومقابلات تجريبية.</span></p>
-      <span class="go ltr">kayancv.com</span>
-    </a>
-    <a class="card" href="https://www.linkedin.com/in/mohamed-mokhtar18/" target="_blank" rel="noopener">
-      <h3>From the Hiring Desk</h3>
-      <p><span class="en">My weekly LinkedIn newsletter on how hiring decisions are made. Out every Sunday.</span><span class="ar">نشرتي الأسبوعية على لينكدإن عن كيف تُتخذ قرارات التوظيف. تصدر كل أحد.</span></p>
-      <span class="go"><span class="en">Subscribe on LinkedIn</span><span class="ar">اشترك على لينكدإن</span></span>
-    </a>
-    <a class="card" href="https://instagram.com/coachmmokhtar" target="_blank" rel="noopener">
-      <h3><span class="en">Daily career tips</span><span class="ar">نصائح مهنية يومية</span></h3>
-      <p><span class="en">One short, practical post every day on Instagram and LinkedIn.</span><span class="ar">منشور قصير وعملي كل يوم على إنستجرام ولينكدإن.</span></p>
-      <span class="go ltr">@coachmmokhtar</span>
-    </a>
+<section id="kayan" style="padding-top:0"><div class="wrap">
+  <div class="kayan">
+    <div class="stack">
+      <div class="word">KAYAN</div>
+      <div class="eyebrow"><span class="en">A career tool by Mohamed Mokhtar</span><span class="ar">أداة مهنية من محمد مختار</span></div>
+      <h2><span class="en">Make your CV tell your value.</span><span class="ar">اجعل سيرتك الذاتية تعكس قيمتك.</span></h2>
+      <p class="muted"><span class="en">KAYAN is an independent CV review experience designed to help candidates understand how their CV communicates their experience and where it can be stronger.</span><span class="ar">كيان تجربة مستقلة لمراجعة السيرة الذاتية، تساعد المرشحين على فهم طريقة عرض خبراتهم وتحديد الجوانب التي يمكن تحسينها.</span></p>
+    </div>
+    <div class="btns"><a class="btn solid" href="https://kayancv.com" target="_blank" rel="noopener"><span class="en">Try KAYAN free</span><span class="ar">جرّب KAYAN مجاناً</span></a></div>
   </div>
 </div></section>
 
 <section id="contact" style="padding-top:0"><div class="wrap">
   <div class="close">
-    <h2><span class="en">Ready to start your next chapter?</span><span class="ar">جاهز لتبدأ فصلك القادم؟</span></h2>
-    <p><span class="en">Pick a time that suits you and book directly. Prefer to write first? Message me on LinkedIn or Instagram.</span><span class="ar">اختر الموعد المناسب لك واحجز مباشرة. تفضّل الكتابة أولًا؟ راسلني على لينكدإن أو إنستجرام.</span></p>
-    <a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book a call on Calendly</span><span class="ar">احجز جلستك على Calendly</span></a>
+    <div class="eyebrow" style="color:#F0B03A"><span class="en">Your next step</span><span class="ar">خطوتك القادمة</span></div>
+    <h2><span class="en">You don’t have to figure it all out alone.</span><span class="ar">لا يجب أن تكتشف كل شيء وحدك.</span></h2>
+    <p><span class="en">Start with a conversation about where you are and where you would like to go.</span><span class="ar">ابدأ بمحادثة عن مكانك الآن والمكان الذي تريد الوصول إليه.</span></p>
+    <div class="cta">
+      <a class="btn solid" href="https://calendly.com/MOHAMED-MOKHTAR" target="_blank" rel="noopener"><span class="en">Book a call on Calendly</span><span class="ar">احجز جلستك على Calendly</span></a>
+      <a class="btn wa-link" href="https://wa.me/971581115890" target="_blank" rel="noopener"><span class="en">Message me on WhatsApp</span><span class="ar">راسلني على واتساب</span></a>
+    </div>
+    <ul class="info">
+      <li><small><span class="en">Based in</span><span class="ar">الموقع</span></small><span class="en">Abu Dhabi, UAE · Online worldwide</span><span class="ar">أبوظبي، الإمارات · أونلاين لكل الدول</span></li>
+      <li><small><span class="en">Phone &amp; WhatsApp</span><span class="ar">الهاتف وواتساب</span></small><a class="ltr" href="tel:+971581115890">+971 58 111 5890</a></li>
+      <li><small><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></small><a class="ltr" href="mailto:mohamed.mokhtar18@outlook.com">mohamed.mokhtar18@outlook.com</a></li>
+      <li><small><span class="en">Languages</span><span class="ar">اللغات</span></small><span class="en">Arabic &amp; English</span><span class="ar">العربية والإنجليزية</span></li>
+    </ul>
     <div class="links">
       <a href="https://www.linkedin.com/in/mohamed-mokhtar18/" target="_blank" rel="noopener"><small>LinkedIn</small><span class="ltr">in/mohamed-mokhtar18</span></a>
-      <a href="https://linktr.ee/CoachMokhtar" target="_blank" rel="noopener"><small><span class="en">All links</span><span class="ar">كل الروابط</span></small><span class="ltr">linktr.ee/CoachMokhtar</span></a>
       <a href="https://instagram.com/coachmmokhtar" target="_blank" rel="noopener"><small>Instagram</small><span class="ltr">@coachmmokhtar</span></a>
-      <a href="https://kayancv.com" target="_blank" rel="noopener"><small>KAYAN</small><span class="ltr">kayancv.com</span></a>
+      <a href="https://linktr.ee/CoachMokhtar" target="_blank" rel="noopener"><small><span class="en">All links</span><span class="ar">كل الروابط</span></small><span class="ltr">linktr.ee/CoachMokhtar</span></a>
     </div>
   </div>
 </div></section>
-
 </main>
-
-<footer><div class="wrap">© 2026 <span class="en">Mohamed Mokhtar · ICF ACC Career Coach · UAE</span><span class="ar">محمد مختار · كارير كوتش معتمد ICF ACC · الإمارات</span></div></footer>
-
+<footer><div class="wrap">© <span id="year">2026</span> <span class="en">Mohamed Mokhtar · ICF ACC Career Coach · All rights reserved.</span><span class="ar">محمد مختار · كارير كوتش معتمد ICF ACC · جميع الحقوق محفوظة.</span></div></footer>
+<a class="wa-float wa-link" href="https://wa.me/971581115890" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
 <script>
 (function(){
-  var root=document.documentElement,btn=document.getElementById('lang-toggle');
-  function set(l){
-    root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
-    btn.textContent=l==='ar'?'English':'عربي';
-    document.title=l==='ar'?'محمد مختار كارير كوتش':'Mohamed Mokhtar Career Coach';
-  }
-  btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+var root=document.documentElement,btn=document.getElementById('lang-toggle');
+var WA="971581115890";
+var waMsg={en:"Hello Mohamed, I’m interested in career coaching. I’d like to know more about your services.",ar:"مرحباً محمد، أنا مهتم/ة بخدمات الكارير كوتشنج وأرغب في معرفة المزيد عن الخدمات."};
+function L(){return root.lang==="ar"?"ar":"en"}
+function setWa(){document.querySelectorAll(".wa-link").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(waMsg[L()])})}
+function setLang(l){
+  root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+  btn.textContent=l==='ar'?'English':'عربي';
+  document.title=l==='ar'?'محمد مختار | كوتش مهني':'Mohamed Mokhtar Career Coach';
+  setWa();
+  if(!$("discQuiz").hidden)renderQ();else if(!$("discResult").hidden)result(true);
+}
+btn.addEventListener('click',function(){setLang(L()==='ar'?'en':'ar')});
+document.getElementById("year").textContent=new Date().getFullYear();
+var Q=[
+{en:"When a new project starts, I usually…",ar:"عند بداية مشروع جديد، عادةً…",o:{D:["take charge and set the goal","أتولى القيادة وأحدد الهدف"],I:["get people excited about it","أحمّس الفريق للفكرة"],S:["make sure everyone is comfortable with the plan","أتأكد إن الجميع مرتاح للخطة"],C:["study the details and requirements first","أدرس التفاصيل والمتطلبات أولاً"]}},
+{en:"People who know me would describe me as…",ar:"اللي يعرفوني يوصفوني بأني…",o:{D:["direct and decisive","مباشر وحاسم"],I:["friendly and talkative","اجتماعي وكثير الكلام"],S:["calm and dependable","هادئ ويُعتمد عليه"],C:["precise and organised","دقيق ومنظم"]}},
+{en:"Under pressure, I tend to…",ar:"تحت الضغط، أميل إلى…",o:{D:["push harder to get results","أضغط أكثر للوصول للنتيجة"],I:["talk it through with others","أتكلم عنه مع الآخرين"],S:["stay patient and keep going steadily","أصبر وأستمر بثبات"],C:["double-check everything","أراجع كل شيء مرتين"]}},
+{en:"In a meeting, I am most likely to…",ar:"في الاجتماعات، غالباً…",o:{D:["push for a decision","أدفع لاتخاذ قرار"],I:["share ideas and energy","أطرح أفكار وأضيف حماس"],S:["listen and support others","أستمع وأدعم الآخرين"],C:["ask questions about the facts","أسأل عن الحقائق والأرقام"]}},
+{en:"What motivates me most is…",ar:"أكثر شيء يحفزني هو…",o:{D:["winning and achieving challenges","الإنجاز والتغلب على التحديات"],I:["recognition and working with people","التقدير والعمل مع الناس"],S:["stability and a supportive team","الاستقرار وفريق متعاون"],C:["doing things correctly and with quality","إنجاز العمل بشكل صحيح وبجودة"]}},
+{en:"When I make a decision, I…",ar:"عندما أتخذ قراراً…",o:{D:["decide quickly and move on","أقرر بسرعة وأكمل"],I:["follow my instinct and enthusiasm","أتبع إحساسي وحماسي"],S:["take my time and consider others","آخذ وقتي وأراعي الآخرين"],C:["analyse all the options carefully","أحلل كل الخيارات بعناية"]}},
+{en:"What frustrates me most at work is…",ar:"أكثر ما يزعجني في العمل…",o:{D:["slow progress and wasted time","البطء وضياع الوقت"],I:["being ignored or working alone too long","التجاهل أو العمل وحدي لفترة طويلة"],S:["sudden changes and conflict","التغيير المفاجئ والخلافات"],C:["mistakes and unclear instructions","الأخطاء والتعليمات غير الواضحة"]}},
+{en:"My ideal work environment is…",ar:"بيئة العمل المثالية لي…",o:{D:["fast-paced with clear targets","سريعة وفيها أهداف واضحة"],I:["social, creative and fun","اجتماعية ومبدعة وممتعة"],S:["friendly, calm and predictable","ودية وهادئة ومستقرة"],C:["structured with clear standards","منظمة وفيها معايير واضحة"]}},
+{en:"When there is a disagreement, I…",ar:"عند حدوث خلاف…",o:{D:["say my opinion openly and firmly","أقول رأيي بوضوح وحزم"],I:["try to lighten the mood and persuade","أحاول ألطف الجو وأقنع"],S:["look for a compromise that keeps peace","أبحث عن حل وسط يحافظ على الهدوء"],C:["refer to facts and logic","أرجع للحقائق والمنطق"]}},
+{en:"I'm at my best when I…",ar:"أكون في أفضل حالاتي عندما…",o:{D:["lead and solve big problems","أقود وأحل مشاكل كبيرة"],I:["present, network and inspire","أعرض وأتواصل وألهم الآخرين"],S:["help and support a team","أساعد وأدعم فريق"],C:["plan, analyse and perfect the work","أخطط وأحلل وأتقن العمل"]}},
+{en:"When learning something new, I prefer…",ar:"عند تعلم شيء جديد أفضّل…",o:{D:["jumping in and figuring it out","أبدأ مباشرة وأتعلم بالتجربة"],I:["learning with a group","التعلم مع مجموعة"],S:["step-by-step guidance","إرشاد خطوة بخطوة"],C:["reading and understanding it deeply","القراءة والفهم بعمق"]}},
+{en:"Others value me most for my…",ar:"الآخرون يقدرون فيّ أكثر…",o:{D:["confidence and drive","ثقتي واندفاعي"],I:["positivity and communication","إيجابيتي وتواصلي"],S:["loyalty and patience","وفائي وصبري"],C:["accuracy and expertise","دقتي وخبرتي"]}}
+];
+var P={
+D:{c:"#B4483A",en:["Dominance","Results-driven, direct and decisive."],ar:["الحسم (Dominance)","تركّز على النتائج، مباشر وحاسم."],
+ s:{en:["Takes initiative","Makes fast decisions","Thrives on challenges"],ar:["تبادر بسرعة","تتخذ قرارات سريعة","تتألق مع التحديات"]},
+ g:{en:["Can seem impatient","May overlook others' feelings","Risk of rushing details"],ar:["قد تبدو غير صبور","قد تتجاهل مشاعر الآخرين","قد تستعجل التفاصيل"]},
+ r:{en:["Management & leadership","Sales & business development","Entrepreneurship"],ar:["الإدارة والقيادة","المبيعات وتطوير الأعمال","ريادة الأعمال"]}},
+I:{c:"#C4820A",en:["Influence","Enthusiastic, social and persuasive."],ar:["التأثير (Influence)","متحمس، اجتماعي ومقنع."],
+ s:{en:["Builds relationships easily","Motivates others","Creative communicator"],ar:["تبني علاقات بسهولة","تحفّز الآخرين","تتواصل بإبداع"]},
+ g:{en:["Can lose focus on details","May over-promise","Dislikes routine"],ar:["قد تفقد التركيز على التفاصيل","قد تَعِد بأكثر من اللازم","لا تحب الروتين"]},
+ r:{en:["Marketing & communications","Training & coaching","Customer-facing roles"],ar:["التسويق والاتصال","التدريب والكوتشنج","الأدوار المتعاملة مع العملاء"]}},
+S:{c:"#3F7D64",en:["Steadiness","Calm, loyal and supportive."],ar:["الثبات (Steadiness)","هادئ، وفي وداعم."],
+ s:{en:["Reliable team player","Great listener","Patient and consistent"],ar:["عضو فريق يُعتمد عليه","مستمع ممتاز","صبور ومستمر"]},
+ g:{en:["Resists sudden change","May avoid conflict","Hesitates to say no"],ar:["تقاوم التغيير المفاجئ","قد تتجنب المواجهة","تتردد في قول لا"]},
+ r:{en:["HR & people support","Operations & administration","Healthcare & education"],ar:["الموارد البشرية ودعم الموظفين","العمليات والإدارة","الصحة والتعليم"]}},
+C:{c:"#2F5597",en:["Conscientiousness","Analytical, precise and quality-focused."],ar:["الدقة (Conscientiousness)","تحليلي، دقيق ويهتم بالجودة."],
+ s:{en:["High-quality work","Strong analytical thinking","Organised and systematic"],ar:["عمل عالي الجودة","تفكير تحليلي قوي","منظم ومنهجي"]},
+ g:{en:["Can be overly self-critical","May over-analyse decisions","Slower with ambiguity"],ar:["قد تنتقد نفسك كثيراً","قد تبالغ في التحليل","تتأخر مع الغموض"]},
+ r:{en:["Finance & accounting","Engineering & IT","Data analysis & quality"],ar:["المالية والمحاسبة","الهندسة وتقنية المعلومات","تحليل البيانات والجودة"]}}
+};
+var ans=[],i=0,shuffles=[];
+Q.forEach(function(){var k=["D","I","S","C"];for(var j=k.length-1;j>0;j--){var r=Math.floor(Math.random()*(j+1));var t=k[j];k[j]=k[r];k[r]=t}shuffles.push(k)});
+function $(id){return document.getElementById(id)}
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function show(id){["discStart","discQuiz","discResult"].forEach(function(x){$(x).hidden=x!==id})}
+function renderQ(){
+  var l=L(),q=Q[i];
+  $("discCount").textContent=(l==="ar"?"سؤال ":"Question ")+(i+1)+" / "+Q.length;
+  $("discBar").style.width=(i/Q.length*100)+"%";
+  $("discQ").textContent=q[l];
+  var box=$("discOpts");box.innerHTML="";
+  shuffles[i].forEach(function(k){
+    var b=document.createElement("button");b.type="button";b.className="disc-opt"+(ans[i]===k?" sel":"");
+    b.textContent=q.o[k][l==="ar"?1:0];
+    b.onclick=function(){ans[i]=k;b.classList.add("sel");setTimeout(function(){if(i<Q.length-1){i++;renderQ()}else{result()}},220)};
+    box.appendChild(b);
+  });
+  $("discBack").disabled=i===0;
+}
+function scores(){var s={D:0,I:0,S:0,C:0};ans.forEach(function(a){s[a]++});return s}
+function result(stay){
+  show("discResult");var l=L(),s=scores(),order=["D","I","S","C"].sort(function(a,b){return s[b]-s[a]}),top=order[0],p=P[top];
+  $("discLetter").textContent=top;$("discLetter").style.background=p.c;
+  $("discName").textContent=p[l][0];$("discTag").textContent=p[l][1];
+  var bars=$("discBars");bars.innerHTML="";
+  ["D","I","S","C"].forEach(function(k){var pct=Math.round(s[k]/Q.length*100);
+    var row=document.createElement("div");row.className="row";
+    row.innerHTML='<span>'+k+' · '+esc(P[k][l][0].replace(/ \(.*\)/,""))+'</span><div class="track"><i style="background:'+P[k].c+'"></i></div><em>'+pct+'%</em>';
+    bars.appendChild(row);setTimeout(function(){row.querySelector("i").style.width=pct+"%"},60)});
+  [["discStr","s"],["discGrow","g"],["discRoles","r"]].forEach(function(x){$(x[0]).innerHTML=p[x[1]][l].map(function(t){return"<li>"+esc(t)+"</li>"}).join("")});
+  var sec=order[1]&&s[order[1]]>0?order[1]:"";
+  var msg=l==="ar"?"مرحباً محمد، أكملت اختبار DISC على موقعك. نمطي الأساسي: "+top+(sec?" والثانوي: "+sec:"")+" (D "+s.D+" / I "+s.I+" / S "+s.S+" / C "+s.C+"). أرغب في مناقشة النتيجة."
+    :"Hi Mohamed, I completed the DISC test on your website. My primary style is "+top+(sec?", secondary "+sec:"")+" (D "+s.D+" / I "+s.I+" / S "+s.S+" / C "+s.C+"). I'd like to discuss my result.";
+  $("discWa").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+  if(!stay)$("discResult").scrollIntoView({behavior:"smooth",block:"start"});
+}
+$("discGo").onclick=function(){i=0;ans=[];show("discQuiz");renderQ()};
+$("discBack").onclick=function(){if(i>0){i--;renderQ()}};
+$("discAgain").onclick=function(){i=0;ans=[];show("discQuiz");renderQ()};
+setWa();
 })();
+
 </script>
 </body>
 </html>
