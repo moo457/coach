@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed Mokhtar Career Coach</title>
 <meta name="description" content="Mohamed Mokhtar, ICF ACC Career Coach helping fresh graduates and professionals worldwide build career clarity and take confident next steps.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230D272D'/%3E%3Cpath d='M9 30V15l11 11 11-11v15' fill='none' stroke='%23EAF2F0' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='11.5' r='3.4' fill='%23F0B03A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230D272D'/%3E%3Cpath d='M9 30V15l11 11 11-11v15' fill='none' stroke='%23EAF2F0' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='11.5' r='3.4' fill='%236FA8FF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   --ink:#0D272D;
   --muted:#52696D;
   --line:#D2DCD9;
-  --accent:#C4820A;
+  --accent:#1F5FD1;
   --accent-ink:#FFFFFF;
   --deep:#0D272D;
   --deep-ink:#EAF2F0;
@@ -31,13 +31,13 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --paper:#0A1A1E;--surface:#11262B;--ink:#E8F0EE;--muted:#9DB3B3;--line:#234048;
-    --accent:#F0B03A;--accent-ink:#1A1300;--deep:#15323A;--deep-ink:#EAF2F0;--deep-muted:#A9BEBD;
+    --accent:#6FA8FF;--accent-ink:#06182B;--deep:#15323A;--deep-ink:#EAF2F0;--deep-muted:#A9BEBD;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --paper:#0A1A1E;--surface:#11262B;--ink:#E8F0EE;--muted:#9DB3B3;--line:#234048;
-  --accent:#F0B03A;--accent-ink:#1A1300;--deep:#15323A;--deep-ink:#EAF2F0;--deep-muted:#A9BEBD;
+  --accent:#6FA8FF;--accent-ink:#06182B;--deep:#15323A;--deep-ink:#EAF2F0;--deep-muted:#A9BEBD;
   color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0}
@@ -119,7 +119,7 @@ section{padding-block:64px}
 .versus li::before{position:absolute;inset-inline-start:0;top:0;font-weight:700}
 .before li{color:var(--muted)}
 .before li::before{content:"×";color:var(--muted)}
-.after li::before{content:"✓";color:#F0B03A}
+.after li::before{content:"✓";color:#6FA8FF}
 
 /* programmes */
 .flag{border:2px solid var(--accent)}
@@ -132,7 +132,7 @@ section{padding-block:64px}
 .band .muted{color:var(--deep-muted)}
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
 .steps li{counter-increment:s;border-top:2px solid rgba(234,242,240,.25);padding-top:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.steps li::before{content:"0" counter(s);font-family:var(--display);font-weight:800;font-size:1.6rem;color:#F0B03A;font-variant-numeric:tabular-nums}
+.steps li::before{content:"0" counter(s);font-family:var(--display);font-weight:800;font-size:1.6rem;color:#6FA8FF;font-variant-numeric:tabular-nums}
 .steps p{font-size:.93rem;color:var(--deep-muted)}
 
 /* about */
@@ -202,7 +202,7 @@ footer{padding-block:26px 40px;font-size:.85rem;color:var(--muted)}
 }
 /* animated icons */
 .ic{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
-.ic.dark{background:rgba(240,176,58,.16);color:#F0B03A;margin-bottom:16px}
+.ic.dark{background:rgba(111,168,255,.16);color:#6FA8FF;margin-bottom:16px}
 .ic svg{width:34px;height:34px;overflow:visible}
 .ic svg *{transform-box:view-box;transform-origin:50% 50%}
 .stats li{align-items:center;flex-wrap:nowrap;gap:14px}
@@ -247,7 +247,7 @@ html[lang="ar"] .quote-xl{line-height:1.45}
 .stats span{color:var(--muted);font-size:.92rem}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .trio div{background:var(--deep);color:var(--deep-ink);border-radius:18px;padding:24px;min-width:0}
-.trio h3{color:#F0B03A;margin-bottom:6px;font-size:1.25rem}
+.trio h3{color:#6FA8FF;margin-bottom:6px;font-size:1.25rem}
 .trio p{color:var(--deep-muted);font-size:.95rem}
 .sub{margin-top:54px;display:flex;flex-direction:column;gap:14px}
 .bridge{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
@@ -259,8 +259,8 @@ html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
 .checks li::before{content:"\2713";position:absolute;inset-inline-start:16px;color:var(--accent);font-weight:700}
 .mission{margin-top:54px;background:var(--deep);color:var(--deep-ink);border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:12px}
 .mission p{color:#DCE6E4;font-size:1.05rem;max-width:70ch}
-.mission .sign{font-family:var(--display);color:#F0B03A;font-weight:600}
-.mission .eyebrow{color:#F0B03A}
+.mission .sign{font-family:var(--display);color:#6FA8FF;font-weight:600}
+.mission .eyebrow{color:#6FA8FF}
 /* DISC */
 .disc-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px;max-width:900px}
 .disc-card [hidden]{display:none!important}
@@ -301,15 +301,15 @@ html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
 .cvc>*{min-width:0}
 .cvc ul.feat{list-style:none;padding:0;display:grid;gap:8px;margin:6px 0 10px}
 .cvc ul.feat li{border:1px solid rgba(234,242,240,.2);border-radius:10px;padding:10px 14px;font-size:.95rem}
-.paid{align-self:flex-start;border:1px solid #F0B03A;color:#F0B03A;border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600}
-.deckbox{border:1px solid rgba(240,176,58,.35);border-radius:22px;padding:22px}
+.paid{align-self:flex-start;border:1px solid #6FA8FF;color:#6FA8FF;border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:600}
+.deckbox{border:1px solid rgba(111,168,255,.35);border-radius:22px;padding:22px}
 .levels{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:14px}
-.levels span{background:#F0B03A;color:#1A1300;font-weight:700;font-size:.66rem;text-align:center;border-radius:6px;padding:7px 2px}
+.levels span{background:#6FA8FF;color:#06182B;font-weight:700;font-size:.66rem;text-align:center;border-radius:6px;padding:7px 2px}
 .deck{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.deck div{background:#fff;color:#0D272D;border:2px solid #F0B03A;border-radius:10px;min-height:70px;display:grid;place-items:center;text-align:center;padding:8px;font-weight:700;font-size:.84rem;line-height:1.3}
+.deck div{background:#fff;color:#0D272D;border:2px solid #6FA8FF;border-radius:10px;min-height:70px;display:grid;place-items:center;text-align:center;padding:8px;font-weight:700;font-size:.84rem;line-height:1.3}
 .deck .lock{background:repeating-linear-gradient(135deg,#E9EEEC 0 8px,#DCE3E1 8px 16px);border-color:#C9D3D0;color:#7B8D8F}
 .more{text-align:center;margin-top:14px;color:var(--deep-muted);font-size:.9rem}
-.more b{color:#F0B03A;font-family:var(--display);font-size:1.2rem}
+.more b{color:#6FA8FF;font-family:var(--display);font-size:1.2rem}
 /* kayan + contact */
 .kayan{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
 .kayan>*{min-width:0}
@@ -317,7 +317,7 @@ html[dir="rtl"] .checks li{padding:14px 42px 14px 16px}
 .kayan .btns{display:flex;flex-direction:column;gap:10px}
 .info{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 32px;width:100%;margin-top:10px}
 .info li{padding:12px 0;border-top:1px solid rgba(234,242,240,.16);display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
-.info small{color:#F0B03A;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.info small{color:#6FA8FF;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
 .info a{text-decoration:none}
 .close .cta{margin-top:4px}
 .close .btn{color:var(--deep-ink)}
@@ -353,7 +353,7 @@ nav a.kay:hover{border-color:var(--accent);color:var(--accent);transform:transla
 
 <div class="offer"><span class="en">Free: discover your DISC style in 3 minutes. <a href="#disc">Take the test</a></span><span class="ar">مجانًا: اكتشف نمط شخصيتك DISC في 3 دقائق. <a href="#disc">ابدأ الاختبار</a></span></div>
 <header class="wrap bar">
-  <a class="brand" href="#top"><svg class="logo" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Mohamed Mokhtar logo"><rect width="40" height="40" rx="10" fill="var(--deep)"/><path d="M9 30V15l11 11 11-11v15" fill="none" stroke="#EAF2F0" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="11.5" r="3.4" fill="#F0B03A"/></svg><span class="en">Mohamed Mokhtar</span><span class="ar">محمد مختار</span></a>
+  <a class="brand" href="#top"><svg class="logo" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Mohamed Mokhtar logo"><rect width="40" height="40" rx="10" fill="var(--deep)"/><path d="M9 30V15l11 11 11-11v15" fill="none" stroke="#EAF2F0" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="11.5" r="3.4" fill="#6FA8FF"/></svg><span class="en">Mohamed Mokhtar</span><span class="ar">محمد مختار</span></a>
   <nav>
     <a class="hide" href="#services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
     <a class="hide" href="#perspective"><span class="en">My view</span><span class="ar">وجهة نظري</span></a>
@@ -393,7 +393,7 @@ nav a.kay:hover{border-color:var(--accent);color:var(--accent);transform:transla
 
 <section id="contact" style="padding:56px 0 0"><div class="wrap">
   <div class="close">
-    <div class="eyebrow" style="color:#F0B03A"><span class="en">Your next step</span><span class="ar">خطوتك القادمة</span></div>
+    <div class="eyebrow" style="color:#6FA8FF"><span class="en">Your next step</span><span class="ar">خطوتك القادمة</span></div>
     <h2><span class="en">You don’t have to figure it all out alone.</span><span class="ar">لا يجب أن تكتشف كل شيء وحدك.</span></h2>
     <p><span class="en">Start with a conversation about where you are and where you would like to go.</span><span class="ar">ابدأ بمحادثة عن مكانك الآن والمكان الذي تريد الوصول إليه.</span></p>
     <div class="cta">
